@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap');
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+     font-family: "Kumbh Sans", sans-serif;
+}
+
+
+body{
+  background-image: linear-gradient(to bottom, #b068e9, #6463e7 147%);
+  height: 100vh;
+  padding-inline: 2.4rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container{
+  padding-inline: 2.4rem;
+  padding-bottom: 3rem;
+  padding-top: 13.2rem;
+  background-color: white;
+    border-radius: 2.3rem;
+  box-shadow: 0 5rem 5rem -2rem rgba(53, 18, 122, 0.5);
+
+  width: 100%;
+  max-width: 50rem;
+  position: relative;
+}
+
+h1{
+  font-size: 3.2rem;
+  font-weight: bold;
+  text-align: center;
+  color: #1e1f36;
+
+  margin-bottom: 4rem;
+}
+
+.question{
+  border-bottom: 1px solid #e8e8ea;
+  margin-bottom: 1.5rem;
+}
+
+.question button{
+  font-size: 1.3rem;
+  color: #4b4c5f;
+
+  border: unset;
+  background-color: white;
+  text-align: left;
+  width: 100%;
+  height: 4rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  cursor: pointer;
+  transition: color 0.3s;
+
+  &:hover{
+    color: #f47b56;
+
+  }
+}
+
+.arrow-btn.flipped{
+  transform: rotate(180deg);
+}
+
+.arrow-btn{
+  transition: transform 0.3s;
+}
+
+
+.btn-opened{
+  font-weight: bold;
+}
+
+
+.question-content{
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #787887;
+  background-color: white;
+
+  display: none;
+    padding-bottom: 1.6rem;
+}
+
+.text-opened{
+  display: block;
+}
+
+
+.question.opened {
+
+  button{
+    font-weight: bold;
+  }
+
+  img{
+    transform: rotate(180deg);
+  }
+
+  .question-content{
+    display: block;
+  }
+}
+
+
+.img-container{
+  position: absolute;
+  width: 24rem;
+  left: 50%;
+  top: -11rem;
+  transform: translateX(-50%);
+}
+
+.main-img{
+  width: 100%;
+}
+
+.pattern-img{
+  transform: translateY(-7rem);
+}
+
+
+
+@media (min-width: 1000px) {
+
+  body{
+    .container{
+      display: flex;
+      padding: 0;
+
+      max-width: 92rem;
+      min-height: 56rem;
+      overflow: hidden;
+    } 
+
+    h1{
+      text-align: left;
+    }
+
+    .img-container.content{
+      width: 50%;
+    }
+
+    .img-container{
+      position: relative;
+      top: unset;
+      left: unset;
+      transform: unset;
+
+      display: flex;
+      align-items: center;
+
+      transform: translateX(8rem);
+    }
+  }
+
+  .main-img{
+    z-index: 2;
+  }
+
+  .pattern-img{
+    position: absolute;
+    top: -27rem;
+    right: 0;
+
+    z-index: 1;
+  }
+
+  .content{
+    padding-right: 9.5rem;
+    padding-left: 9.5rem;
+    padding-top: 6.5rem;
+  }
+  
+}
